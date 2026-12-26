@@ -17,13 +17,15 @@
 
 ---
 
-<p align="center"><img src="InvertPendulum.svg.png" width="34%" alt="Inverted pendulum model"></p>
+<p align="center"><img src="assets/balancing_robot.jpg" width="78%" alt="The two-wheeled self-balancing robot"></p>
 
 ## TL;DR
 
 A two-wheeled robot is an inverted pendulum that falls unless it is actively controlled. This project covers the full loop: modeling, automatic controller tuning in simulation, mechanical design and embedded control.
 
 ## Method
+
+<p align="center"><img src="InvertPendulum.svg.png" width="34%" alt="Inverted pendulum model"></p>
 
 ### Angle estimation
 
@@ -55,12 +57,14 @@ A genetic algorithm searches **nine gains**, for three PID loops, by simulating 
 
 ## Hardware
 
+<p align="center"><img src="assets/balancing_robot_front.jpg" width="70%" alt="Front view: gear motors, battery pack, electronics and radio receiver"></p>
+
 | Part | Model |
 |---|---|
 | Controller | Arduino Uno |
 | IMU | MPU6050 |
 | Motor driver | L298 |
-| Motors | JGB37-520 with encoders |
+| Motors | JGB37-520 with encoders, 12 V, 333 RPM |
 
 ## Quick start
 
